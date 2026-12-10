@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.8 (2026-12-10)
 - Button position: keep the button in a fixed place or right above the keyboard. Above the keyboard, the button glides with the keyboard as it opens and closes.
 - Button size: small, medium or large.
 - Snap grid of 4 or 8 dp. The dragged button jumps from node to node, and a fading patch of the grid shows around it.
