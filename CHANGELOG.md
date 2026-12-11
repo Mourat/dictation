@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.9 (2026-12-11)
+- Dictionary of terms in Settings: words that sound like a term are written as the term, in Cyrillic or Latin. GigaAM and Parakeet on the processor also use the terms as hints while they recognize.
+- The language model gets the dictionary terms too.
+
 ## 0.4.8 (2026-12-10)
 - Button position: keep the button in a fixed place or right above the keyboard. Above the keyboard, the button glides with the keyboard as it opens and closes.
 - Button size: small, medium or large.
