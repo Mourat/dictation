@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.10 (2026-12-13)
+- The Test tab is gone. Pick the model in Settings > Recognition.
+
 ## 0.4.9 (2026-12-11)
 - Dictionary of terms in Settings: words that sound like a term are written as the term, in Cyrillic or Latin. GigaAM and Parakeet on the processor also use the terms as hints while they recognize.
 - The language model gets the dictionary terms too.
